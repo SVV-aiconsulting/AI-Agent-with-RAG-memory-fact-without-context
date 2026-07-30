@@ -1,0 +1,10 @@
+# Требуется Python 3.11 или новее (проверено на 3.14).
+aiogram==3.30.0
+openai==2.46.0
+python-dotenv==1.1.1
+httpx==0.28.1
+# Нужен только если TELEGRAM_PROXY_URL начинается с socks5://
+aiohttp-socks==0.10.1
+
+# Примечание: Pinecone используется по REST через httpx (см. app/services/vector_store.py),
+# отдельный клиент pinecone не требуется.
